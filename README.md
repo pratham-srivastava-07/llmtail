@@ -32,6 +32,8 @@ After each reply a dim line shows tokens, tokens per second, time to first token
 
 ## How it works
 
+What every file does and why: [`ARCHITECTURE.md`](ARCHITECTURE.md).
+
 | File | Role |
 |---|---|
 | `src/sse_parser.rs` | SSE parser with no I/O: bytes in, event data out |
